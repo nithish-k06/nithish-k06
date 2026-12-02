@@ -1,6 +1,6 @@
 <div align="center">🟢 NITHISH K
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Python+Developer;Java+Programmer;Django+Developer;Welcome+to+my+Digital+World!" />"> SYSTEM ONLINE | DEVELOPER MODE ACTIVATED"
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Python+Developer;Cyber+Analyst;Welcome+to+my+Digital+World!" />"> SYSTEM ONLINE | DEVELOPER MODE ACTIVATED"
 
 <img src="https://komarev.com/ghpvc/?username=nithish-k06&color=00ff41&style=for-the-badge" /></div>---
 
@@ -12,9 +12,6 @@ class Nithish:
     skills = ["Python", "Java", "HTML", "CSS"]
     framework = ["Django"]
     role = "Developer"
-
-    def mission(self):
-        return "Build. Learn. Innovate."
 
 ⚡ MY TECH STACK
 
@@ -48,8 +45,6 @@ class Nithish:
 
 <div align="center">[ ACCESS GRANTED ]
 [ WELCOME TO MY DIGITAL WORLD ]
-
-🟢 THINK | CODE | BUILD | REPEAT 🟢
 
 Thanks for visiting my profile!
 
